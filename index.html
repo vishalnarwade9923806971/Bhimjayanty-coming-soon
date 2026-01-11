@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>भीम जयंती अग्रिम शुभकामनाएं</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- WhatsApp Preview -->
+<meta property="og:title" content="भीम जयंती अग्रिम शुभकामनाएं">
+<meta property="og:description" content="डॉ. बाबासाहेब आंबेडकर जयंती के पावन अवसर पर अग्रिम शुभकामनाएं">
+<meta property="og:image" content="bhim.jpg">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#0a4fa3, #ffffff);
+    text-align:center;
+    color:#000;
+    overflow-x:hidden;
+}
+
+.header{
+    background:#003b8f;
+    color:#fff;
+    padding:12px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* 💙 Blue hearts rain */
+.heart{
+    position:fixed;
+    top:-30px;
+    pointer-events:none;
+    animation: fall linear infinite;
+    z-index:1;
+}
+@keyframes fall{
+    0%{transform:translateY(-30px) rotate(0deg);opacity:1;}
+    100%{transform:translateY(110vh) rotate(360deg);opacity:0;}
+}
+
+/* Poster */
+.poster{
+    margin-top:20px;
+    position:relative;
+    z-index:5;
+}
+.poster img{
+    width:85%;
+    max-width:300px;
+    border-radius:14px;
+    animation: glow 3s infinite ease-in-out, float 4s infinite ease-in-out;
+}
+@keyframes glow{
+    0%{box-shadow:0 0 12px #003b8f;}
+    50%{box-shadow:0 0 28px #ffffff;}
+    100%{box-shadow:0 0 12px #003b8f;}
+}
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+.message{
+    margin:20px;
+    font-size:20px;
+    font-weight:bold;
+    color:#003b8f;
+}
+
+.play-btn{
+    background:#003b8f;
+    color:#fff;
+    padding:12px 25px;
+    border-radius:30px;
+    display:inline-block;
+    margin:10px;
+    cursor:pointer;
+}
+
+input{
+    padding:12px;
+    width:230px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    text-align:center;
+    font-size:16px;
+    margin-top:15px;
+}
+
+.share-btn{
+    background:#25D366;
+    color:white;
+    padding:14px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-size:18px;
+    display:inline-block;
+    margin:20px 0;
+}
+
+.ad-box{
+    margin:15px auto;
+    display:flex;
+    justify-content:center;
+    min-height:60px;
+}
+
+.footer{
+    background:#003b8f;
+    color:#fff;
+    padding:10px;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body onclick="startAudio()">
+
+<div class="header">
+🙏 भीम जयंती अग्रिम शुभकामनाएं 🙏
+</div>
+
+<!-- 🔝 TOP ADS (Delayed JS) -->
+<div class="ad-box" id="adTop1"></div>
+<div class="ad-box" id="adTop2"></div>
+
+<!-- Poster -->
+<div class="poster">
+    <img src="bhim.jpg" alt="डॉ. बाबासाहेब आंबेडकर">
+</div>
+
+<div class="message">
+💙 डॉ. बाबासाहेब आंबेडकर जयंती के<br>
+पावन अवसर पर आप सभी को<br>
+अग्रिम शुभकामनाएं 💙
+</div>
+
+<div class="play-btn" onclick="startAudio()">🔊 भीम गीत चलाएं</div>
+<audio id="bhimAudio" src="bhim.mp3" loop></audio>
+
+<!-- 🔴 320x50 Banner -->
+<div class="ad-box" id="banner320"></div>
+
+<input type="text" id="username" placeholder="अपना नाम लिखें">
+
+<a class="share-btn" href="javascript:void(0)" onclick="shareBhim()">
+📲 व्हाट्सएप पर साझा करें
+</a>
+
+<!-- 🔴 Native Ad -->
+<div class="ad-box">
+  <div id="container-ae068d53f4f33bf8063d6b7b7d06d312"></div>
+</div>
+
+<div class="footer">
+© भीम जयंती विशेष | जय भीम 💙
+</div>
+
+<!-- 💙 Hearts Animation -->
+<script>
+const hearts=["💙","💙","💙"];
+function createHeart(){
+    let h=document.createElement("div");
+    h.className="heart";
+    h.innerText="💙";
+    h.style.left=(Math.random()*80+10)+"vw";
+    h.style.fontSize=(Math.random()*10+18)+"px";
+    h.style.animationDuration=(Math.random()*3+4)+"s";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),7000);
+}
+setInterval(createHeart,500);
+</script>
+
+<!-- 🔊 Audio -->
+<script>
+let audioStarted=false;
+function startAudio(){
+    if(audioStarted) return;
+    audioStarted=true;
+    document.getElementById("bhimAudio").play();
+}
+</script>
+
+<!-- 📲 WhatsApp Share -->
+<script>
+function shareBhim(){
+    startAudio();
+    let name=document.getElementById("username").value.trim() || "आपका मित्र";
+    let msg=
+`🙏 भीम जयंती अग्रिम शुभकामनाएं 🙏
+
+डॉ. बाबासाहेब आंबेडकर जयंती के
+पावन अवसर पर अग्रिम शुभेच्छाएं 💙
+
+यह संदेश ${name} की तरफ़ से
+
+👇👇
+${window.location.href}`;
+    window.open("https://wa.me/?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+
+<!-- 🧠 ADS LOADER (DELAYED & SAFE) -->
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+
+  // Top JS Ad 1
+  setTimeout(()=>{ 
+    let s=document.createElement("script");
+    s.src="https://fertilitywailceramic.com/08/d1/06/08d10629aa265c409d347e29d6f3cc31.js";
+    s.async=true;
+    document.getElementById("adTop1").appendChild(s);
+  },800);
+
+  // Top JS Ad 2
+  setTimeout(()=>{ 
+    let s=document.createElement("script");
+    s.src="https://fertilitywailceramic.com/0e/71/20/0e7120c23a431c3664e7e40184c2f0ec.js";
+    s.async=true;
+    document.getElementById("adTop2").appendChild(s);
+  },1600);
+
+  // Banner 320x50
+  setTimeout(()=>{
+    window.atOptions={
+      key:'f9a9051d3e7dbae2a00fd520abea040a',
+      format:'iframe',
+      height:50,
+      width:320,
+      params:{}
+    };
+    let s=document.createElement("script");
+    s.src="https://fertilitywailceramic.com/f9a9051d3e7dbae2a00fd520abea040a/invoke.js";
+    s.async=true;
+    document.getElementById("banner320").appendChild(s);
+  },2400);
+
+  // Native Ad
+  setTimeout(()=>{
+    let s=document.createElement("script");
+    s.src="https://fertilitywailceramic.com/ae068d53f4f33bf8063d6b7b7d06d312/invoke.js";
+    s.async=true;
+    document.body.appendChild(s);
+  },3200);
+
+});
+</script>
+
+</body>
+</html>
